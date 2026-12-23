@@ -1,0 +1,53 @@
+[
+ {
+  "config": "dense",
+  "label": "Dense only (baseline)",
+  "recall@1": 0.23333333333333334,
+  "recall@5": 0.48333333333333334,
+  "recall@10": 0.5666666666666667,
+  "ndcg@10": 0.38080323974007046,
+  "mrr@10": 0.3233994708994709,
+  "p50_ms": 10.330503499517363,
+  "p95_ms": 24.114646000271023,
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.22991366858401105,
+  "context_precision": 0.772916666638941,
+  "ragas_n": 7,
+  "gen_latency_s": 4.469685170707368,
+  "cost_per_query_usd": 9.126585365853659e-05
+ },
+ {
+  "config": "hybrid_rrf",
+  "label": "Hybrid: dense + BM25, RRF",
+  "recall@1": 0.35,
+  "recall@5": 0.8166666666666667,
+  "recall@10": 0.9333333333333333,
+  "ndcg@10": 0.6426002206558391,
+  "mrr@10": 0.5493253968253968,
+  "p50_ms": 24.19035949969839,
+  "p95_ms": 32.595757999843045,
+  "faithfulness": null,
+  "answer_relevancy": null,
+  "context_precision": null,
+  "ragas_n": 0,
+  "gen_latency_s": null,
+  "cost_per_query_usd": null
+ },
+ {
+  "config": "hybrid_rrf_rerank",
+  "label": "Hybrid + cross-encoder re-rank",
+  "recall@1": 0.5833333333333334,
+  "recall@5": 0.9666666666666667,
+  "recall@10": 0.9833333333333333,
+  "ndcg@10": 0.8109772125508664,
+  "mrr@10": 0.7523809523809524,
+  "p50_ms": 668.3775749997949,
+  "p95_ms": 787.737224999546,
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.2939719138383215,
+  "context_precision": 0.8814814814584645,
+  "ragas_n": 7,
+  "gen_latency_s": 5.303700820200083,
+  "cost_per_query_usd": 0.00010311000000000001
+ }
+]
