@@ -1,0 +1,6 @@
+data/index/
+results/generation.jsonl
+results/ragas_scores.jsonl
+__pycache__/
+*.pyc
+.venv/
