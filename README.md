@@ -28,7 +28,7 @@ What moved, and by how much:
 - **Context precision: 0.773 to 0.881.** The RAGAS metric that tracks retrieval directly: fewer irrelevant passages survive into the generator's context.
 - **Answer relevancy: 0.230 to 0.294.** Better context produces answers that address the question more often, but the effect is smaller than the retrieval effect, which is expected when the generator itself is the weak link.
 - **Faithfulness: 1.000 in both.** The 0.5B judge did not discriminate here: every claim it extracted from either pipeline's answers was judged supported. That is a limitation of a small local judge, not evidence that both pipelines are equally grounded, and it is the first thing to replace with a hosted model.
-- **p95 latency: 12.5 ms to 855.8 ms.** Re-ranking 20 candidates with a cross-encoder is the whole cost, measured on 2 vCPU with no GPU. That is the trade the last section argues about.
+- **p95 latency: 24 ms to 788 ms.** Re-ranking 20 candidates with a cross-encoder is the whole cost, measured on 2 vCPU with no GPU. That is the trade the last section argues about. Latency on a shared 2-vCPU machine moves by up to a factor of two between runs; the table is one complete run and the recall and nDCG figures repeat exactly.
 
 
 ![quality against latency](results/quality_vs_latency.svg)
