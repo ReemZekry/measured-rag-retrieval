@@ -1,9 +1,3 @@
-"""Fail loudly if the evaluation set and the corpus drift apart.
-
-Every question names the passage that answers it and the facts that passage must
-contain. If a chunk id changes or a fact moves, this exits non-zero instead of
-letting the score quietly change meaning.
-"""
 import json, sys
 from pathlib import Path
 
