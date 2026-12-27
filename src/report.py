@@ -1,4 +1,3 @@
-"""Turn the result files into the results table, the chart and results/results.md."""
 import json, statistics
 from pathlib import Path
 
