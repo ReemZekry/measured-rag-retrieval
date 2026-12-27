@@ -1,8 +1,3 @@
-"""Embed passages and build the dense index (faiss, exact inner product).
-
-Resumable: embeddings are written in shards so a slow machine can build the
-index over several runs. `python src/build_index.py` loops until complete.
-"""
 import argparse, json, os, time
 from pathlib import Path
 import numpy as np
