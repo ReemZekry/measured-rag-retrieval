@@ -1,0 +1,14 @@
+{
+ "model": "gpt-4o-mini",
+ "model_id": "gpt-4o-mini-2024-07-18",
+ "provider": "OpenAI",
+ "currency": "USD",
+ "unit": "per 1M tokens",
+ "input_per_mtok": 0.15,
+ "output_per_mtok": 0.6,
+ "price_type": "standard text-token list price",
+ "source_url": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+ "retrieved_at": "2026-12-27",
+ "used_by": "src/report.py (PRICES) converts measured token counts to cost_per_query_usd",
+ "note": "The source page marks gpt-4o-mini as deprecated as of the retrieval date; the published standard rates above are unchanged. Batch and cached-input rates are lower and are not used here."
+}
