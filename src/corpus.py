@@ -1,9 +1,3 @@
-"""Corpus loading and chunking.
-
-The unit of retrieval is a passage: a fixed-size window of a job posting with
-overlap, because a posting is far longer than the 256-token window the
-bi-encoder was trained on. Gold labels in the evaluation set are passage ids.
-"""
 import json, re
 from pathlib import Path
 
