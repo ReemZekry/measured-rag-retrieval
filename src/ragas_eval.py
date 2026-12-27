@@ -1,9 +1,3 @@
-"""Score the generated answers with RAGAS: faithfulness, answer relevancy, context precision.
-
-The judge is a local instruction-tuned model constrained to JSON, so the scores are
-reproducible without an API key. Every score is written as it is produced, so a run
-can be resumed on a slow machine.
-"""
 import argparse, asyncio, json, os, re, time
 from pathlib import Path
 
