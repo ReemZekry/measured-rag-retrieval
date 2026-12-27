@@ -7,7 +7,7 @@ ORDER = ["dense", "hybrid_rrf", "hybrid_rrf_rerank"]
 LABEL = {"dense": "Dense only (baseline)", "hybrid_rrf": "Hybrid: dense + BM25, RRF",
          "hybrid_rrf_rerank": "Hybrid + cross-encoder re-rank"}
 # Published list prices used to turn measured token counts into a cost per query.
-# Source and date are recorded in results/cost_basis.json by record_prices.py.
+# Model, prices, currency, source URL and read date: results/cost_basis.json.
 PRICES = {"in_per_mtok": 0.15, "out_per_mtok": 0.60}
 
 def load_jsonl(p):
