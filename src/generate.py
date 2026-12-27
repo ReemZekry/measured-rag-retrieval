@@ -1,8 +1,3 @@
-"""Answer each evaluation question from the retrieved passages with a local model.
-
-Resumable: one JSON line per (config, question) appended to results/generation.jsonl,
-so a slow machine can finish the run over several invocations.
-"""
 import argparse, json, os, time
 from pathlib import Path
 
