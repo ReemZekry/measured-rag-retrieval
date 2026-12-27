@@ -92,7 +92,7 @@ make index retrieval report
 
 **The corpus is one domain.** Job postings have their own vocabulary and their own repetition, so these numbers should not be read as a claim about retrieval over, say, legal contracts. The evaluation set is the part worth reusing: the pipeline code does not know what the documents are.
 
-**Cost per query is modelled, not billed.** The pipeline runs locally, so there is no metered invoice. The cost column is computed from the measured input and output token counts at published list prices for a hosted model of similar size, and the price source and date are recorded in `results/cost_basis.json`. Embedding and re-ranking cost is CPU time here, not dollars.
+**Cost per query is modelled, not billed.** The pipeline runs locally, so there is no metered invoice. The cost column is computed from the measured input and output token counts at the published list prices of one hosted model, GPT-4o mini: $0.15 per million input tokens and $0.60 per million output tokens, USD, read from OpenAI's model page on 2026-12-27. The model, both prices, the currency, the source URL and the read date are recorded in `results/cost_basis.json`, which also notes that the page marks the model deprecated. Embedding and re-ranking cost is CPU time here, not dollars.
 
 **p95 on 2 vCPU.** Re-ranking 20 candidates with a small cross-encoder is 800 ms per query on this machine. On a GPU, or batched across queries, it is a different number entirely. The measured figure is the honest one for the hardware in the repository.
 
