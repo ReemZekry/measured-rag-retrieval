@@ -1,4 +1,3 @@
-"""Run every pipeline over the evaluation set and report retrieval metrics and latency."""
 import argparse, json, math, statistics, time
 from pathlib import Path
 import evalset
