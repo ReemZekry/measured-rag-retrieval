@@ -1,4 +1,3 @@
-"""Quality against latency for the three pipelines."""
 import json
 from pathlib import Path
 import matplotlib
