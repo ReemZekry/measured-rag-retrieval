@@ -1,9 +1,3 @@
-"""Fetch a snapshot of public AI/DS job postings from company ATS job boards.
-
-Greenhouse and Ashby both expose public, unauthenticated job-board JSON APIs.
-We snapshot the postings to data/corpus/postings.jsonl so the evaluation set
-stays reproducible even after the live postings change or expire.
-"""
 import json, re, sys, time, urllib.request, hashlib
 from pathlib import Path
 
