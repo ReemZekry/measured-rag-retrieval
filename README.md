@@ -43,6 +43,10 @@ What moved, and by how much:
 
 ## How it works
 
+![Five-stage hybrid retrieval framework: BM25 and dense retrieval, reciprocal rank fusion, cross-encoder re-ranking, then an explainability stage](docs/hybrid-retrieval-framework.jpg)
+
+*The general shape of the approach: query, candidate retrieval, hybrid fusion, re-ranking, explainability. This repository implements stages 1 to 4 on job postings; the embedding models named in the figure and its LIME and attention-heatmap stage are not what it runs.*
+
 ```
 question
    ├── bi-encoder (all-MiniLM-L6-v2) ──► FAISS exact search ──► top 50 ─┐
