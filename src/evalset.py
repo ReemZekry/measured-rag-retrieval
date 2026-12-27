@@ -1,9 +1,3 @@
-"""Load the evaluation set and resolve each question's gold passage.
-
-Gold is stored as a document id plus a quoted anchor rather than a chunk id, so the
-set survives re-chunking and a refreshed corpus. Resolution picks the chunk of that
-document which contains the anchor, breaking ties by the recorded position.
-"""
 import json
 from collections import defaultdict
 from pathlib import Path
