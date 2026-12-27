@@ -1,4 +1,3 @@
-"""Retrieval strategies under test: dense, BM25, reciprocal-rank fusion, cross-encoder re-ranking."""
 import json, os, re, time
 from pathlib import Path
 
